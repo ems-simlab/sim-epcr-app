@@ -1,0 +1,19 @@
+Sim ePCR (part of EMS Sim Lab)
+Copyright 2026 Christopher Hansen
+
+Licensed under the Apache License, Version 2.0 (see the LICENSE file).
+
+The names "EMS Sim Lab" and "Sim ePCR" and their logos identify this
+project. The Apache License does not grant permission to use them (see
+section 6 of the License), except as needed to describe where the work
+came from.
+
+This product includes third-party software under the MIT License:
+  jsPDF 2.5.1             (c) 2010-2021 James Hall, (c) 2015-2021 yWorks GmbH
+                          vendor/LICENSE-jspdf.txt
+  jsPDF-AutoTable 3.8.2   (c) 2014 Simon Bengtsson
+                          vendor/LICENSE-jspdf-autotable.txt
+
+Sim ePCR is a training tool for simulated patients only. It is not a medical
+record system and must never be used for real patient care or real patient
+information.

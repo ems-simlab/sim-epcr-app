@@ -1,0 +1,5 @@
+Paste this entry into tools.js inside TOOLS = [ ... ], with the other
+'sim' tools (for example right after Scenario Timer):
+
+  { title: 'Sim ePCR', icon: '📝', category: 'sim', status: 'live', href: 'tools/sim-epcr.html',
+    desc: 'A practice electronic patient care report: dispatch to signatures, with vitals, stroke screen and medication tools, then print the finished chart to PDF.' },
